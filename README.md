@@ -1,5 +1,7 @@
 [Tinku Hackathon](https://hackathon.thetribu.dev/)
 
+> **Versión 2:** [Mediodía](./v2/README.md), una simulación de 212 plantas en 3D que corre en el navegador.
+
 # MiTechoRentable · Plataforma unificada de operación solar
 
 Equipo **RootWave** · TINKU Hackathon 2026 · [Sitio del evento](https://hackathon.thetribu.dev/) · [Problema](./docs/problem/problema.md) · [Guía técnica](./docs/resources/technical_guide.md) · [Rúbrica](./docs/resources/rubrica_participantes.md)

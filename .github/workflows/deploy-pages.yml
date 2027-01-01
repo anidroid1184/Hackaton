@@ -35,6 +35,12 @@ jobs:
       - run: npm run build
         working-directory: frontend
 
+      # Mediodía (versión 2) se publica en /v2/, sin tocar la demo original.
+      - run: npm ci && npm test && npm run build
+        working-directory: v2
+
+      - run: cp -r v2/dist frontend/dist/v2
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: frontend/dist
